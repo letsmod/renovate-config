@@ -80,6 +80,15 @@
       "matchDepNames": ["python"],
       "matchUpdateTypes": ["minor"],
       "dependencyDashboardApproval": true
+    },
+    {
+      "description": "HashiCorp's CI/CD was breached on 2026-12-05 and release signing credentials may have been exposed (HCSEC-2026-64), so hold updates of HashiCorp packages (Terraform providers, the Terraform version, Docker images, GitHub Actions, Go modules) on the Dependency Dashboard until HashiCorp confirms the cleanup is finished. Before approving one, check that the release has a matching tag and changelog and was published by the usual release account (INFRA-1220). Vulnerability-alert PRs are exempt, so security fixes still arrive; check them the same way before merging.",
+      "matchPackageNames": [
+        "hashicorp/**",
+        "docker.io/hashicorp/**",
+        "github.com/hashicorp/**"
+      ],
+      "dependencyDashboardApproval": true
     }
   ]
 }
